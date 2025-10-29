@@ -1,0 +1,13 @@
+.page-content {
+  padding-left: 20px;   /* left spacing */
+  padding-right: 20px;  /* right spacing */
+  box-sizing: border-box; /* ensures padding doesn't break layout */
+  max-width: 1200px;     /* optional: limits content width on large screens */
+  margin: 0 auto;        /* centers content horizontally */
+}
+@media (max-width: 768px) {
+  .page-container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}

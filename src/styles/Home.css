@@ -1,0 +1,74 @@
+.hero-section {
+  background: url("/public/images/boudhnath_stupa.jpg") center/cover no-repeat;
+  height: 90vh;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.55);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.search-form {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.hotel-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.hotel-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(13, 110, 253, 0.2); /* soft blue shadow */
+}
+
+/* Image styling */
+.hotel-card img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Card text area */
+.hotel-card .card-body {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Hotel title */
+.hotel-card .card-title {
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+/* Hotel location */
+.hotel-card .card-text {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Section title styling */
+.hotels-section h2 {
+  color: #003366;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Add padding to separate rows visually */
+.hotels-section .row > .col-md-4:nth-child(n+4) {
+  margin-top: 2rem;
+}
