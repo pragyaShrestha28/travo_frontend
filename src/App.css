@@ -1,0 +1,80 @@
+.page-content {
+  padding-left: 20px;   /* left spacing */
+  padding-right: 20px;  /* right spacing */
+  box-sizing: border-box; /* ensures padding doesn't break layout */
+  max-width: 1200px;     /* optional: limits content width on large screens */
+  margin: 0 auto;        /* centers content horizontally */
+}
+@media (max-width: 768px) {
+  .page-container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+/* Generic page header for Home/Dashboard */
+.page-header {
+  background: linear-gradient(135deg, #111827 0%, #1f2937 50%, #0b1220 100%);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 24px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(3, 7, 18, 0.25);
+}
+
+.page-header h1,
+.page-header h2 {
+  margin: 0 0 6px 0;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.page-header p {
+  margin: 0;
+  opacity: 0.85;
+}
+
+/* Stat card enhancements */
+.stat-card {
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.section-title {
+  margin-top: 14px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #f8fafc;
+  padding: 20px;
+  border-right: 1px solid rgba(0, 0, 0, 0.06);
+  min-height: 100vh;
+}
+
+.sidebar-title {
+  color: #111827;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.sidebar-links li {
+  margin-bottom: 8px;
+}
+
+.sidebar-links a {
+  color: #374151;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.sidebar-links a:hover {
+  color: #111827;
+  text-decoration: underline;
+}
